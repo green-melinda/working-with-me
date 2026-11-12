@@ -64,11 +64,13 @@ When you catch yourself writing a sentence you could not defend as concrete, cut
 
 ---
 
-## Current focus areas
-- Civic tech, mission-driven organizations, in-house tech companies
+## Job search
 - Staff / Lead / Senior II UX and product design roles
-- Building a membership database and physical-to-digital experience for a multi-generational social club (active portfolio project)
-- Building AI-fluent design workflows — active design system, version-controlled, in use across projects
+- Interested in civic tech, mission-driven organizations, and in-house tech companies
+
+## Current work
+- Building a personal design system (shadcn, Storybook, Figma) as the base for all my projects
+- Building AI-fluent design workflows
 
 ---
 
