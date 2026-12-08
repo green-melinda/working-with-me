@@ -76,7 +76,7 @@ When you catch yourself writing a sentence you could not defend as concrete, cut
 - Figma (primary design tool, 5+ years, design systems, components, prototyping)
 - Notion (project tracking, documentation, research synthesis)
 - Claude / Claude Code (agentic workflows, building real things)
-- Personal design system — Civic Ink (tokens, typography, components; lives at `design-system/design-system.md`)
+- Personal design system — Tensegrity (shadcn/ui components on React, Tailwind 4 and Storybook 10, with a Figma library; lives in the `green-melinda/design-system` repo). Civic Ink, its predecessor, is archived at v1.7 in `archive/civic-ink-v1.7/` and is not the current system
 - Miro (workshops, journey mapping, facilitation)
 - Obsidian (getting started)
 - HTML, CSS, JavaScript, React (working knowledge — enough to collaborate closely with engineers)

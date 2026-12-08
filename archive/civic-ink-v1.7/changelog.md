@@ -5,6 +5,11 @@ Format: `## v[version] — [month year]` followed by a brief list.
 
 ---
 
+## Archived · December 2026
+- Civic Ink stops at v1.7. Its successor is **Tensegrity**, a themeable component library in [green-melinda/design-system](https://github.com/green-melinda/design-system), where Civic Ink continues as a theme
+- The Civic Ink theme there has moved on from v1.7: white page, cobalt primary by day, Schibsted Grotesk headings, 2px corners, and a 4pt grid. Tensegrity's changelog lists every change
+- Moved these files from `design-system/` to `archive/civic-ink-v1.7/`. Their contents are unchanged, so paths and versions inside them still describe v1.7
+
 ## v1.7 — July 2026
 - Body typeface changed from Instrument Sans to **Schibsted Grotesk** in all instances — `design-system.md`, `tokens.css` (`--font-body`), and the type-rule addendum's structure/chrome role
 - Renamed `civic-ink-type-rule-v1.6.md` → `civic-ink-type-rule-v1.7.md` and updated its title to match the current version (rule content unchanged)
